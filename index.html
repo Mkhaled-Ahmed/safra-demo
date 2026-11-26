@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سفرة | عشاء واحد على سفرة طويلة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="load"><span id="lc">٠٠</span><i></i></div>
+<div class="cur" id="cur"><b></b></div>
+<header><a class="lg" href="#s1">سفرة</a><nav id="rail"><a data-c="1" href="#s1">١<em>السفرة</em></a><a data-c="2" href="#s2">٢<em>المزة</em></a><a data-c="3" href="#s3">٣<em>النار</em></a><a data-c="4" href="#s4">٤<em>الحلو</em></a><a data-c="5" href="#s5">٥<em>الحساب</em></a></nav></header>
+<canvas id="gl"></canvas>
+<div class="grain"></div>
+
+<section class="ch" id="s1"><div class="pin">
+  <div class="cam"><img id="mood" src="mood.jpg" alt=""><img id="lit" src="mood.jpg" alt=""><div class="vig"></div></div>
+  <h1 id="big"><span>سفرة</span></h1>
+  <p class="cap" id="cap1">عشاء واحد · على سفرة طويلة · في الزمالك</p>
+  <div class="hint">اسحب لتبدأ العشاء</div>
+</div></section>
+
+<div class="mq" id="mq"><div class="mt"><span>حمص</span><span>مشاوي</span><span>كبّة</span><span>فتوش</span><span>كنافة</span><span>بقلاوة</span><span>متبّل</span><span>شيش طاووق</span><span>حمص</span><span>مشاوي</span><span>كبّة</span><span>فتوش</span><span>كنافة</span><span>بقلاوة</span><span>متبّل</span><span>شيش طاووق</span></div></div>
+<section class="ch" id="s2"><div class="pin tun">
+  <div class="num">٠٢</div>
+  <h2 class="huge" id="h2a">مزّة</h2>
+  <div class="world" id="world">
+    <figure class="fr f1" style="--x:-24vw;--y:-8vh;--z:0"><img src="plate-hummus.webp" alt=""><figcaption>حمص بالطحينة</figcaption></figure>
+    <figure class="fr sq f2" style="--x:26vw;--y:6vh;--z:-700px"><img src="mezze.jpg" alt=""><figcaption>مزّة الأرض</figcaption></figure>
+    <figure class="fr f3" style="--x:-18vw;--y:10vh;--z:-1400px"><img src="plate-fattoush.webp" alt=""><figcaption>فتوش بالرمان</figcaption></figure>
+    <figure class="fr sq f4" style="--x:20vw;--y:-10vh;--z:-2100px"><img src="interior.jpg" alt=""><figcaption>الصالة</figcaption></figure>
+    <figure class="fr f5" style="--x:-6vw;--y:-4vh;--z:-2800px"><img src="plate-tawook.webp" alt=""><figcaption>شيش طاووق</figcaption></figure>
+  </div>
+  <p class="txt" id="t2">نبدأ بالصغير. حمص مخفوق، فتوش بالرمان، وخبز طالع من الفرن بيتحط على السفرة قبل ما تقعد.</p>
+</div></section>
+
+<section class="ch" id="s3"><div class="pin fire">
+  <div class="glow" id="glow"></div>
+  <div class="reveal" id="rv"><img src="grill.jpg" alt="الفحم"></div>
+  <h2 class="huge o" id="h3">النار</h2>
+  <div class="plt"><img id="pg" src="plate-grill.webp" alt="مشاوي"></div>
+  <p class="txt r" id="t3">فحم حقيقي، وسيخ على نار هادية. الدور مش بيستعجل، والطبق بيوصل وهو لسه بيتنفس.</p>
+</div></section>
+
+<section class="ch" id="s4"><div class="pin orb">
+  <img class="obg" src="dessert.jpg" alt="">
+  <h2 class="huge" id="h4">حُلو</h2>
+  <div class="ring" id="ring">
+    <img style="--a:0deg" src="plate-baklava.webp" alt=""><img style="--a:60deg" src="plate-kunafa.webp" alt=""><img style="--a:120deg" src="plate-hummus.webp" alt=""><img style="--a:180deg" src="plate-grill.webp" alt=""><img style="--a:240deg" src="plate-fattoush.webp" alt=""><img style="--a:300deg" src="plate-tawook.webp" alt="">
+  </div>
+  <p class="txt" id="t4">كنافة نابلسية بالقطر، وبقلاوة مع قهوة. آخر الليل بيتقفل بحاجة حلوة.</p>
+</div></section>
+
+<section class="ch" id="s5"><div class="pin end">
+  <div class="bill" id="bill">
+    <h3>الحساب</h3><p class="sm">سفرة · الزمالك · بيانات تجريبية</p>
+    <form id="form"><label>الاسم<input required></label><label>الموبايل<input required inputmode="tel"></label><label>عدد الأفراد<input type="number" min="1" value="4"></label><label>الليلة<input type="date" required></label><button class="btn" type="submit">احجز سفرتك</button><p id="msg"></p></form>
+  </div>
+  <h2 class="huge sm2" id="h5">نشوفكم<br>على السفرة</h2>
+</div><footer>موقع تجريبي لعرض التصميم · الصور مولّدة بالذكاء الاصطناعي · بيانات تجريبية</footer></section>
+
+<script src="gsap.min.js"></script><script src="ScrollTrigger.min.js"></script><script src="main.js"></script>
+</body></html>
